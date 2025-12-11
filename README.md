@@ -1,4 +1,4 @@
-# Bank-Loan-Analysis
+# Bank Loan Analysis
 Author: Faris Akram
 Date: 11/12/2021
 
@@ -17,24 +17,20 @@ This report analyzes the credit performance of a synthetic loan portfolio compri
 The analysis primarily aims to quantify the relationship between these parameters and the Total Principal Disbursed versus the Total Collections Value to inform strategic lending decisions.
 
 # Key Findings
-Overall Financial Performance: The portfolio generated $37.4 million in Total Interest Income (gross earnings). However, the total Loan Loss Amount (principal lost from defaults) was $65.53 million. The total The successful lending segment generated enough profit to fully absorb the losses from defaulted loans, resulting in a net profitable lending portfolio.
+1) **Overall Financial Performance:** The portfolio generated $37.4 million in Total Interest Income (gross earnings). However, the total Loan Loss Amount (principal lost from defaults) was $65.53 million. The total The successful lending segment generated enough profit to fully absorb the losses from defaulted loans, resulting in a net profitable lending portfolio.
 
-Defaulted Loan Issuance Rate: The overall default rate is 14.23%. This means that for every 100 loans completed, approximately 14 resulted in a total loss of principal.
+2) Defaulted Loan Issuance Rate: The overall default rate is 13.82%. This means that for every 100 loans completed, approximately 13 resulted in a total loss of principal. Highest Risk by Credit Use Case (Loan Purpose): The riskiest purpose is 'moving', with a staggering 51.37% Principal Loss Rate. This is followed by 'small business' (49.61%) and 'medical' (49.61%).
+* Insight: The bank is severely underpricing the risk associated with small business lending, resulting in a disproportionate amount of losses.
 
-Highest Risk by Credit Use Case (Loan Purpose):
+3) Borrower Stability (Applicant Job Tenure):
+The analysis of Applicant Job Tenure reveals that risk is high and relatively consistent across all groups, with the Principal Loss Rate hovering between 44% and 46%. Counter-Intuitive Risk: The highest loss rate is observed in the '4 Years' tenure group (46.39%), followed closely by the least tenured group, '<1 Years' (46.01%).
+* Insight: Since sustained employment does not translate into significantly lower risk, the underwriting process should decrease its reliance on job duration as a primary stability factor and increase focus on more definitive financial risk metrics, such as the Debt-to-Income (DTI) Ratio.
 
-The riskiest purpose is 'small business', with a staggering 26.72% Default Rate.
+# Data Preparation Process & Source
+This [dataset](https://drive.google.com/drive/folders/1wjjTBUg2SHXJQwVNjI5vHLk6DjI2W7y7) is made available by swapnjeet through his youtube channel Data Tutorials (@datatutorials1). The author choose to sort, organize, transform and manipulate dataset with MS SQL
 
-This is followed by 'renewable_energy' (18.28%) and 'house' (16.19%).
 
-Insight: The bank is severely underpricing the risk associated with small business lending, resulting in a disproportionate amount of losses.
 
-Borrower Stability (Applicant Job Tenure):
 
-The risk of default is consistently high across all employment duration groups, hovering between 13.4% and 14.1%.
-
-The highest default rate is observed in the '5+ Years' group (14.12%), followed closely by the '0-2 Years' group (14.05%).
-
-Insight: Since long tenure does not translate to significantly lower risk, the bank may need to focus more on other risk factors, such as the Debt-to-Income (DTI) Ratio, rather than just job length.
-
+# Dashboard
 [View Dashboard](https://app.powerbi.com/reportEmbed?reportId=ddf73cb8-70d1-4413-ac04-a0dd11c98124&autoAuth=true&ctid=a27f094a-d60c-4289-9b03-4a232072b2e8)
