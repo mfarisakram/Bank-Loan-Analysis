@@ -1,6 +1,6 @@
 # Bank Loan Analysis
 Author: Faris Akram
-Date: 11/12/2021
+Date: 14/12/2021
 
 # Introduction
 This report presents a comprehensive analysis of the loan portfolio for the period of FY2021, using data extracted and modeled in Microsoft Power BI. The analysis focuses on key credit risk indicators and performance metrics essential for strategic lending decisions and portfolio management.
