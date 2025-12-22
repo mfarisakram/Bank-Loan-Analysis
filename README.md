@@ -170,7 +170,7 @@ ORDER BY
 ;
 ```
 # Dashboard
-[View Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzg5ODI5OWUtZTlmNC00YWIyLTliYWQtZWI3NTkyOTczZWI1IiwidCI6ImEyN2YwOTRhLWQ2MGMtNDI4OS05YjAzLTRhMjMyMDcyYjJlOCJ9)
+[View Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzg5ODI5OWUtZTlmNC00YWIyLTliYWQtZWI3NTkyOTczZWI1IiwidCI6ImEyN2YwOTRhLWQ2MGMtNDI4OS05YjAzLTRhMjMyMDcyYjJlOCJ9&pageName=d088d9d6c26648398457)
 
 # Conclusion
 The analysis conclusively demonstrates that the lending portfolio is highly effective at generating income, resulting in a Net Income from Lending of $37.3 million.
